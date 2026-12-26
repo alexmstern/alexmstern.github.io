@@ -11,8 +11,8 @@
      and laptops, then easing up to 20px between 1280px and 1680px wide so
      large monitors don't look sparse. It is also capped at 2.3% of the
      screen height so the site always fits on one screen without scrolling.
-     The tallest page (Projects, with a Dream Mist length card and carousel
-     dots) measures 39.8rem, and 1 / 0.023 = 43.5rem leaves about 8% to spare.
+     The tallest page (Projects on a phone, with the project list above a
+     Dream Mist length card) measures about 39.8rem, and 1 / 0.023 = 43.5rem leaves about 8% to spare.
      Keep project descriptions at or under Dream Mist's length so that stays
      true.
      Every size in App.css is one of these rem tokens, so the nav, both pages
