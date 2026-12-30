@@ -1,3 +1,4 @@
+import ctaWaitTimesIcon from '../assets/cta-wait-times-icon.svg'
 import dreamMistIcon from '../assets/dream-mist-icon.png'
 import feebasFinderIcon from '../assets/feebas-finder-icon.png'
 import trajectoidsIcon from '../assets/trajectoids-icon.webp'
@@ -14,6 +15,14 @@ export type Project = {
 }
 
 export const projects: Project[] = [
+  {
+    name: 'CTA Wait Times',
+    description:
+      "Measures how long riders really wait for Chicago's L trains. Works out when each train reached each station from 4.5 million position reports, then compares the gaps with the schedule. Weekday waits in December 2026 ran about 30% longer than promised. A collector on Google Cloud saves CTA's live feeds.",
+    repoHref: 'https://github.com/alexmstern/cta-data-analysis',
+    icon: ctaWaitTimesIcon,
+    tech: ['python', 'duckdb', 'dbt', 'terraform', 'googlecloud'],
+  },
   {
     name: 'Dream Mist',
     description:
