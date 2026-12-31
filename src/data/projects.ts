@@ -16,6 +16,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: 'Dream Mist',
+    description:
+      "Reimplements Nintendo's discontinued GameSpy-based Wi-Fi Connection protocol in Swift, reviving server-side sync for the Pokémon Black/White and Black 2/White 2 games on real Nintendo DS hardware. Pairs the server with a SwiftUI dashboard for managing synced data, injecting custom content, and applying custom UI skins.",
+    repoHref: 'https://github.com/alexmstern/dream-mist',
+    icon: dreamMistIcon,
+    tech: ['swift'],
+  },
+  {
     name: 'CTA Wait Times',
     description:
       "Measures how long riders really wait for Chicago's L trains compared with the schedule. A collector on Google Cloud saves train positions around the clock. Each morning, a pipeline works out when every train reached each station, compares the gaps with the timetable, and updates a live dashboard.",
@@ -23,14 +31,6 @@ export const projects: Project[] = [
     repoHref: 'https://github.com/alexmstern/cta-data-analysis',
     icon: ctaWaitTimesIcon,
     tech: ['python', 'dbt', 'bigquery', 'duckdb', 'terraform', 'googlecloud'],
-  },
-  {
-    name: 'Dream Mist',
-    description:
-      "Reimplements Nintendo's discontinued GameSpy-based Wi-Fi Connection protocol in Swift, reviving server-side sync for the Pokémon Black/White and Black 2/White 2 games on real Nintendo DS hardware. Pairs the server with a SwiftUI dashboard for managing synced data, injecting custom content, and applying custom UI skins.",
-    repoHref: 'https://github.com/alexmstern/dream-mist',
-    icon: dreamMistIcon,
-    tech: ['swift'],
   },
   {
     name: 'Trajectoids',
