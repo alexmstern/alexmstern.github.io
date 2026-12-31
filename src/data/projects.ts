@@ -22,7 +22,7 @@ export const projects: Project[] = [
     siteHref: 'https://alexstern.io/cta-data-analysis/',
     repoHref: 'https://github.com/alexmstern/cta-data-analysis',
     icon: ctaWaitTimesIcon,
-    tech: ['python', 'duckdb', 'dbt', 'terraform', 'googlecloud'],
+    tech: ['python', 'dbt', 'bigquery', 'duckdb', 'terraform', 'googlecloud'],
   },
   {
     name: 'Dream Mist',
