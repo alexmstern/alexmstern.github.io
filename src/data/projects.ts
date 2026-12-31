@@ -18,7 +18,8 @@ export const projects: Project[] = [
   {
     name: 'CTA Wait Times',
     description:
-      "Measures how long riders really wait for Chicago's L trains. Works out when each train reached each station from 4.5 million position reports, then compares the gaps with the schedule. Weekday waits in December 2026 ran about 30% longer than promised. A collector on Google Cloud saves CTA's live feeds.",
+      "Measures how long riders really wait for Chicago's L trains compared with the schedule. A collector on Google Cloud saves train positions around the clock. Each morning, a pipeline works out when every train reached each station, compares the gaps with the timetable, and updates a live dashboard.",
+    siteHref: 'https://alexstern.io/cta-data-analysis/',
     repoHref: 'https://github.com/alexmstern/cta-data-analysis',
     icon: ctaWaitTimesIcon,
     tech: ['python', 'duckdb', 'dbt', 'terraform', 'googlecloud'],
